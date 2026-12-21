@@ -1,19 +1,19 @@
 {
   "culture": "ar",
   "texts": {
-    "اختار دورًا وحدد الصلاحيات الممنوحة له.": "اختر دورًا وحدد الصلاحيات الممنوحة له.",
-    "اختر دورًا": "اختر دورًا",
-    "إدارة الصلاحيات": "إدارة الصلاحيات",
-    "الدور": "الدور",
-    "تحديث": "تحديث",
-    "تعذر تحميل الأدوار": "تعذر تحميل الأدوار",
-    "تعذر تحميل الصلاحيات": "تعذر تحميل الصلاحيات",
-    "تعذر حفظ الصلاحيات": "تعذر حفظ الصلاحيات",
-    "تم حفظ صلاحيات الدور": "تم حفظ صلاحيات الدور",
-    "جارٍ الحفظ...": "جارٍ الحفظ...",
-    "جارٍ تحميل الصلاحيات...": "جارٍ تحميل الصلاحيات...",
-    "حفظ الصلاحيات": "حفظ الصلاحيات",
-    "لا توجد أدوار متاحة.": "لا توجد أدوار متاحة.",
-    "لم يُرجع الخادم مجموعات صلاحيات لهذا الدور.": "لم يُرجع الخادم مجموعات صلاحيات لهذا الدور."
+    "Permissions:Texts:SelectARoleAndSpecifyThePermissionsGrantedToIt": "اختر دورًا وحدد الصلاحيات الممنوحة له.",
+    "Permissions:Texts:SelectARole": "اختر دورًا",
+    "Permissions:Texts:PermissionManagement": "إدارة الصلاحيات",
+    "Permissions:Texts:Role": "الدور",
+    "Permissions:Texts:Update": "تحديث",
+    "Permissions:Texts:UnableToLoadRoles": "تعذر تحميل الأدوار",
+    "Permissions:Texts:UnableToLoadPermissions": "تعذر تحميل الصلاحيات",
+    "Permissions:Texts:UnableToSaveThePermissions": "تعذر حفظ الصلاحيات",
+    "Permissions:Texts:RolePermissionsHaveBeenSaved": "تم حفظ صلاحيات الدور",
+    "Permissions:Texts:Saving": "جارٍ الحفظ...",
+    "Permissions:Texts:LoadingPermissions": "جارٍ تحميل الصلاحيات...",
+    "Permissions:Texts:SavePermissions": "حفظ الصلاحيات",
+    "Permissions:Texts:NoRolesAvailable": "لا توجد أدوار متاحة.",
+    "Permissions:Texts:TheServerDidNotReturnPermissionGroupsForThisRole": "لم يُرجع الخادم مجموعات صلاحيات لهذا الدور."
   }
 }

@@ -1,17 +1,17 @@
 {
   "culture": "en",
   "texts": {
-    "ابتسامتك تبدأ من هنا": "Your smile starts here",
-    "احجز موعدك الآن": "Book Your Appointment Now",
-    "احجز موعدك مع طبيب الأسنان": "Book Your Appointment with the Dentist",
-    "أنشئ ملفك الطبي، اختر الخدمة والوقت المناسب، وتابع زياراتك وعلاجك من مكان واحد.": "Create your medical file, choose the appropriate service and time, and follow up on your visits and treatment from one place",
-    "بخطوات بسيطة": "In a few simple steps",
-    "بياناتك وزياراتك محفوظة بأمان": "Your data and visits are stored securely",
-    "تسجيل الدخول": "Sign in",
-    "جدول مواعيد منظم بالتاريخ": "Schedule organized by date",
-    "حجز وتأكيد فوري": "Immediate booking and confirmation",
-    "دخول الموظفين": "Staff login",
-    "عيادة الابتسامة": "Smile Clinic",
-    "ملف طبي مبسط": "Simplified medical record"
+    "Landing:Texts:YourSmileStartsHere": "Your smile starts here",
+    "Landing:Texts:BookYourAppointmentNow": "Book Your Appointment Now",
+    "Landing:Texts:BookYourAppointmentWithTheDentist": "Book Your Appointment with the Dentist",
+    "Landing:Texts:CreateYourMedicalFileChooseTheAppropriateServiceAndTimeAndFollowUpOnYourVisitsAndTreatmentFromOnePlace": "Create your medical file, choose the appropriate service and time, and follow up on your visits and treatment from one place",
+    "Landing:Texts:InAFewSimpleSteps": "In a few simple steps",
+    "Landing:Texts:YourDataAndVisitsAreStoredSecurely": "Your data and visits are stored securely",
+    "Landing:Texts:SignIn": "Sign in",
+    "Landing:Texts:ScheduleOrganizedByDate": "Schedule organized by date",
+    "Landing:Texts:ImmediateBookingAndConfirmation": "Immediate booking and confirmation",
+    "Landing:Texts:StaffLogin": "Staff login",
+    "Landing:Texts:SmileClinic": "Smile Clinic",
+    "Landing:Texts:SimplifiedMedicalRecord": "Simplified medical record"
   }
 }

@@ -1,15 +1,15 @@
 {
   "culture": "en",
   "texts": {
-    "أهلاً بك 👋": "Welcome!",
-    "بانتظار التأكيد": "Waiting for confirmation",
-    "عدد الأطباء": "Number of doctors.",
-    "عدد المرضى": "Number of patients",
-    "عرض كل المواعيد": "View all appointments",
-    "لا توجد مواعيد اليوم": "No appointments today",
-    "مؤكد": "Confirmed",
-    "مكتمل": "Completed",
-    "ملغي": "Cancelled",
-    "مواعيد اليوم": "Today's appointments"
+    "Dashboard:Texts:Welcome": "Welcome!",
+    "Dashboard:Texts:WaitingForConfirmation": "Waiting for confirmation",
+    "Dashboard:Texts:NumberOfDoctors": "Number of doctors.",
+    "Dashboard:Texts:NumberOfPatients": "Number of patients",
+    "Dashboard:Texts:ViewAllAppointments": "View all appointments",
+    "Dashboard:Texts:NoAppointmentsToday": "No appointments today",
+    "Dashboard:Texts:Confirmed": "Confirmed",
+    "Dashboard:Texts:Completed": "Completed",
+    "Dashboard:Texts:Cancelled": "Cancelled",
+    "Dashboard:Texts:TodaySAppointments": "Today's appointments"
   }
 }
