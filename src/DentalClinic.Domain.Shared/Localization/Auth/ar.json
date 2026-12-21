@@ -95,6 +95,27 @@
     "Auth:Validation:RequiredFields": "من فضلك أكمل كل البيانات المطلوبة",
     "Auth:Recovery:ForgotPassword": "نسيت كلمة المرور؟",
     "Auth:Registration:NewPatientHint": "يمكنك إنشاء حساب مريض جديد من صفحة التسجيل.",
-    "Auth:Placeholders:PinUuid": "xxxxxxxx-xxxx-xxxx-xxxx-xxxxxxxxxxxx"
+    "Auth:Placeholders:PinUuid": "xxxxxxxx-xxxx-xxxx-xxxx-xxxxxxxxxxxx",
+    "Auth:Navigation:Dashboard": "الرئيسية",
+    "Auth:Navigation:Appointments": "المواعيد والحجوزات",
+    "Auth:Navigation:Patients": "سجلات المرضى",
+    "Auth:Navigation:Visits": "سجل الزيارات",
+    "Auth:Navigation:Services": "الخدمات والأسعار",
+    "Auth:Navigation:Doctors": "الأطباء",
+    "Auth:Navigation:Specialties": "التخصصات",
+    "Auth:Navigation:PatientPortal": "بوابة المريض",
+    "Auth:Navigation:DoctorPortal": "بوابة الطبيب",
+    "Auth:Navigation:Roles": "إدارة الأدوار",
+    "Auth:Navigation:Permissions": "إدارة الصلاحيات",
+    "Auth:Navigation:ClinicName": "عيادة الابتسامة",
+    "Auth:Navigation:PatientAccount": "حساب المريض",
+    "Auth:Navigation:ClinicManager": "مدير العيادة",
+    "Auth:Navigation:DemoMode": "وضع تجريبي — بيانات وهمية",
+    "Auth:Navigation:Logout": "تسجيل الخروج",
+    "Auth:Navigation:LogoutSuccess": "تم تسجيل الخروج بنجاح",
+    "Auth:Navigation:LogoutFailed": "تعذر تسجيل الخروج. حاول مرة أخرى.",
+    "Auth:Navigation:AccessDenied": "ليس لديك صلاحية الوصول إلى هذه الصفحة.",
+    "Auth:Navigation:Close": "إغلاق",
+    "Auth:Navigation:OpenMenu": "القائمة"
   }
 }
