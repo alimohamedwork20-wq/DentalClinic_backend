@@ -49,6 +49,71 @@ public class DentalClinicDomainSharedModule : AbpModule
                 .AddBaseTypes(typeof(AbpValidationResource))
                 .AddVirtualJson("/Localization/DentalClinic");
 
+            options.Resources
+                .Add<AppointmentsResource>("en")
+                .AddBaseTypes(typeof(AbpValidationResource))
+                .AddVirtualJson("/Localization/Appointments");
+
+            options.Resources
+                .Add<AuthResource>("en")
+                .AddBaseTypes(typeof(AbpValidationResource))
+                .AddVirtualJson("/Localization/Auth");
+
+            options.Resources
+                .Add<DashboardResource>("en")
+                .AddBaseTypes(typeof(AbpValidationResource))
+                .AddVirtualJson("/Localization/Dashboard");
+
+            options.Resources
+                .Add<DoctorPortalResource>("en")
+                .AddBaseTypes(typeof(AbpValidationResource))
+                .AddVirtualJson("/Localization/DoctorPortal");
+
+            options.Resources
+                .Add<DoctorsResource>("en")
+                .AddBaseTypes(typeof(AbpValidationResource))
+                .AddVirtualJson("/Localization/Doctors");
+
+            options.Resources
+                .Add<LandingResource>("en")
+                .AddBaseTypes(typeof(AbpValidationResource))
+                .AddVirtualJson("/Localization/Landing");
+
+            options.Resources
+                .Add<PatientPortalResource>("en")
+                .AddBaseTypes(typeof(AbpValidationResource))
+                .AddVirtualJson("/Localization/PatientPortal");
+
+            options.Resources
+                .Add<PatientsResource>("en")
+                .AddBaseTypes(typeof(AbpValidationResource))
+                .AddVirtualJson("/Localization/Patients");
+
+            options.Resources
+                .Add<PermissionsResource>("en")
+                .AddBaseTypes(typeof(AbpValidationResource))
+                .AddVirtualJson("/Localization/Permissions");
+
+            options.Resources
+                .Add<RolesResource>("en")
+                .AddBaseTypes(typeof(AbpValidationResource))
+                .AddVirtualJson("/Localization/Roles");
+
+            options.Resources
+                .Add<ServicesResource>("en")
+                .AddBaseTypes(typeof(AbpValidationResource))
+                .AddVirtualJson("/Localization/Services");
+
+            options.Resources
+                .Add<SpecialtiesResource>("en")
+                .AddBaseTypes(typeof(AbpValidationResource))
+                .AddVirtualJson("/Localization/Specialties");
+
+            options.Resources
+                .Add<VisitsResource>("en")
+                .AddBaseTypes(typeof(AbpValidationResource))
+                .AddVirtualJson("/Localization/Visits");
+
             options.DefaultResourceType = typeof(DentalClinicResource);
             
             options.Languages.Add(new LanguageInfo("en", "en", "English")); 
