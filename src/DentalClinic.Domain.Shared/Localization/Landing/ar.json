@@ -1,0 +1,17 @@
+{
+  "culture": "ar",
+  "texts": {
+    "Landing:Texts:YourSmileStartsHere": "ابتسامتك تبدأ من هنا",
+    "Landing:Texts:BookYourAppointmentNow": "احجز موعدك الآن",
+    "Landing:Texts:BookYourAppointmentWithTheDentist": "احجز موعدك مع طبيب الأسنان",
+    "Landing:Texts:CreateYourMedicalFileChooseTheAppropriateServiceAndTimeAndFollowUpOnYourVisitsAndTreatmentFromOnePlace": "أنشئ ملفك الطبي، اختر الخدمة والوقت المناسب، وتابع زياراتك وعلاجك من مكان واحد.",
+    "Landing:Texts:InAFewSimpleSteps": "بخطوات بسيطة",
+    "Landing:Texts:YourDataAndVisitsAreStoredSecurely": "بياناتك وزياراتك محفوظة بأمان",
+    "Landing:Texts:SignIn": "تسجيل الدخول",
+    "Landing:Texts:ScheduleOrganizedByDate": "جدول مواعيد منظم بالتاريخ",
+    "Landing:Texts:ImmediateBookingAndConfirmation": "حجز وتأكيد فوري",
+    "Landing:Texts:StaffLogin": "دخول الموظفين",
+    "Landing:Texts:SmileClinic": "عيادة الابتسامة",
+    "Landing:Texts:SimplifiedMedicalRecord": "ملف طبي مبسط"
+  }
+}

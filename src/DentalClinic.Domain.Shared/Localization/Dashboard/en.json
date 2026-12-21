@@ -1,0 +1,15 @@
+{
+  "culture": "en",
+  "texts": {
+    "Dashboard:Texts:Welcome": "Welcome!",
+    "Dashboard:Texts:WaitingForConfirmation": "Waiting for confirmation",
+    "Dashboard:Texts:NumberOfDoctors": "Number of doctors.",
+    "Dashboard:Texts:NumberOfPatients": "Number of patients",
+    "Dashboard:Texts:ViewAllAppointments": "View all appointments",
+    "Dashboard:Texts:NoAppointmentsToday": "No appointments today",
+    "Dashboard:Texts:Confirmed": "Confirmed",
+    "Dashboard:Texts:Completed": "Completed",
+    "Dashboard:Texts:Cancelled": "Cancelled",
+    "Dashboard:Texts:TodaySAppointments": "Today's appointments"
+  }
+}

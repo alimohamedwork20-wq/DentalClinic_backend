@@ -1,0 +1,19 @@
+{
+  "culture": "en",
+  "texts": {
+    "Permissions:Texts:SelectARoleAndSpecifyThePermissionsGrantedToIt": "Select a role and specify the permissions granted to it.",
+    "Permissions:Texts:SelectARole": "Select a Role",
+    "Permissions:Texts:PermissionManagement": "Permission Management",
+    "Permissions:Texts:Role": "Role",
+    "Permissions:Texts:Update": "Update",
+    "Permissions:Texts:UnableToLoadRoles": "Unable to load roles",
+    "Permissions:Texts:UnableToLoadPermissions": "Unable to load permissions",
+    "Permissions:Texts:UnableToSaveThePermissions": "Unable to save the permissions",
+    "Permissions:Texts:RolePermissionsHaveBeenSaved": "Role permissions have been saved",
+    "Permissions:Texts:Saving": "Saving...",
+    "Permissions:Texts:LoadingPermissions": "Loading permissions...",
+    "Permissions:Texts:SavePermissions": "Save permissions",
+    "Permissions:Texts:NoRolesAvailable": "No roles available.",
+    "Permissions:Texts:TheServerDidNotReturnPermissionGroupsForThisRole": "The server did not return permission groups for this role."
+  }
+}

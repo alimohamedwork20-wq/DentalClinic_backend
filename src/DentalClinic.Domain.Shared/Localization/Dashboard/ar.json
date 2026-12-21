@@ -1,0 +1,15 @@
+{
+  "culture": "ar",
+  "texts": {
+    "Dashboard:Texts:Welcome": "أهلاً بك 👋",
+    "Dashboard:Texts:WaitingForConfirmation": "بانتظار التأكيد",
+    "Dashboard:Texts:NumberOfDoctors": "عدد الأطباء",
+    "Dashboard:Texts:NumberOfPatients": "عدد المرضى",
+    "Dashboard:Texts:ViewAllAppointments": "عرض كل المواعيد",
+    "Dashboard:Texts:NoAppointmentsToday": "لا توجد مواعيد اليوم",
+    "Dashboard:Texts:Confirmed": "مؤكد",
+    "Dashboard:Texts:Completed": "مكتمل",
+    "Dashboard:Texts:Cancelled": "ملغي",
+    "Dashboard:Texts:TodaySAppointments": "مواعيد اليوم"
+  }
+}
