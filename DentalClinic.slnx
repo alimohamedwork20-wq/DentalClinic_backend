@@ -1,0 +1,23 @@
+<Solution>
+    <Configurations>
+        <Platform Name="Any CPU" />
+    </Configurations>
+    <Folder Name="/src/">
+        <Project Path="src/DentalClinic.Domain/DentalClinic.Domain.csproj" />
+        <Project Path="src/DentalClinic.Application/DentalClinic.Application.csproj" />
+        <Project Path="src/DentalClinic.EntityFrameworkCore/DentalClinic.EntityFrameworkCore.csproj" />
+        <Project Path="src/DentalClinic.Domain.Shared/DentalClinic.Domain.Shared.csproj" />
+        <Project Path="src/DentalClinic.Application.Contracts/DentalClinic.Application.Contracts.csproj" />
+        <Project Path="src/DentalClinic.HttpApi/DentalClinic.HttpApi.csproj" />
+        <Project Path="src/DentalClinic.HttpApi.Client/DentalClinic.HttpApi.Client.csproj" />
+        <Project Path="src/DentalClinic.HttpApi.Host/DentalClinic.HttpApi.Host.csproj" />
+        <Project Path="src/DentalClinic.DbMigrator/DentalClinic.DbMigrator.csproj" />
+    </Folder>
+    <Folder Name="/test/">
+        <Project Path="test/DentalClinic.Application.Tests/DentalClinic.Application.Tests.csproj" />
+        <Project Path="test/DentalClinic.EntityFrameworkCore.Tests/DentalClinic.EntityFrameworkCore.Tests.csproj" />
+        <Project Path="test/DentalClinic.TestBase/DentalClinic.TestBase.csproj" />
+        <Project Path="test/DentalClinic.Domain.Tests/DentalClinic.Domain.Tests.csproj" />
+        <Project Path="test/DentalClinic.HttpApi.Client.ConsoleTestApp/DentalClinic.HttpApi.Client.ConsoleTestApp.csproj" />
+    </Folder>
+</Solution>

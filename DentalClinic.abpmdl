@@ -1,0 +1,114 @@
+{
+  "template": "app",
+  "imports": {
+    "Volo.Abp.LeptonXLiteTheme": {
+      "version": "5.7.0",
+      "isInstalled": true,
+      "creationTime": "12/09/2026 21:51:02 +00:00"
+    },
+    "Volo.Abp.Account": {
+      "version": "10.7.0",
+      "isInstalled": true,
+      "creationTime": "12/09/2026 21:51:02 +00:00"
+    },
+    "Volo.Abp.OpenIddict": {
+      "version": "10.7.0",
+      "isInstalled": true,
+      "creationTime": "12/09/2026 21:51:02 +00:00"
+    },
+    "Volo.Abp.Identity": {
+      "version": "10.7.0",
+      "isInstalled": true,
+      "creationTime": "12/09/2026 21:51:02 +00:00"
+    },
+    "Volo.Abp.TenantManagement": {
+      "version": "10.7.0",
+      "isInstalled": true,
+      "creationTime": "12/09/2026 21:51:02 +00:00"
+    },
+    "Volo.Abp.SettingManagement": {
+      "version": "10.7.0",
+      "isInstalled": true,
+      "creationTime": "12/09/2026 21:51:02 +00:00"
+    },
+    "Volo.Abp.PermissionManagement": {
+      "version": "10.7.0",
+      "isInstalled": true,
+      "creationTime": "12/09/2026 21:51:02 +00:00"
+    },
+    "Volo.Abp.FeatureManagement": {
+      "version": "10.7.0",
+      "isInstalled": true,
+      "creationTime": "12/09/2026 21:51:02 +00:00"
+    },
+    "Volo.Abp.BlobStoring.Database": {
+      "version": "10.7.0",
+      "isInstalled": true,
+      "creationTime": "12/09/2026 21:51:02 +00:00"
+    }
+  },
+  "folders": {
+    "items": {
+      "src": {},
+      "test": {}
+    }
+  },
+  "packages": {
+    "DentalClinic.Application": {
+      "path": "src/DentalClinic.Application/DentalClinic.Application.abppkg",
+      "folder": "src"
+    },
+    "DentalClinic.Application.Tests": {
+      "path": "test/DentalClinic.Application.Tests/DentalClinic.Application.Tests.abppkg",
+      "folder": "test"
+    },
+    "DentalClinic.Domain.Shared": {
+      "path": "src/DentalClinic.Domain.Shared/DentalClinic.Domain.Shared.abppkg",
+      "folder": "src"
+    },
+    "DentalClinic.Application.Contracts": {
+      "path": "src/DentalClinic.Application.Contracts/DentalClinic.Application.Contracts.abppkg",
+      "folder": "src"
+    },
+    "DentalClinic.HttpApi": {
+      "path": "src/DentalClinic.HttpApi/DentalClinic.HttpApi.abppkg",
+      "folder": "src"
+    },
+    "DentalClinic.HttpApi.Client": {
+      "path": "src/DentalClinic.HttpApi.Client/DentalClinic.HttpApi.Client.abppkg",
+      "folder": "src"
+    },
+    "DentalClinic.EntityFrameworkCore.Tests": {
+      "path": "test/DentalClinic.EntityFrameworkCore.Tests/DentalClinic.EntityFrameworkCore.Tests.abppkg",
+      "folder": "test"
+    },
+    "DentalClinic.EntityFrameworkCore": {
+      "path": "src/DentalClinic.EntityFrameworkCore/DentalClinic.EntityFrameworkCore.abppkg",
+      "folder": "src"
+    },
+    "DentalClinic.TestBase": {
+      "path": "test/DentalClinic.TestBase/DentalClinic.TestBase.abppkg",
+      "folder": "test"
+    },
+    "DentalClinic.Domain.Tests": {
+      "path": "test/DentalClinic.Domain.Tests/DentalClinic.Domain.Tests.abppkg",
+      "folder": "test"
+    },
+    "DentalClinic.HttpApi.Client.ConsoleTestApp": {
+      "path": "test/DentalClinic.HttpApi.Client.ConsoleTestApp/DentalClinic.HttpApi.Client.ConsoleTestApp.abppkg",
+      "folder": "test"
+    },
+    "DentalClinic.DbMigrator": {
+      "path": "src/DentalClinic.DbMigrator/DentalClinic.DbMigrator.abppkg",
+      "folder": "src"
+    },
+    "DentalClinic.HttpApi.Host": {
+      "path": "src/DentalClinic.HttpApi.Host/DentalClinic.HttpApi.Host.abppkg",
+      "folder": "src"
+    },
+    "DentalClinic.Domain": {
+      "path": "src/DentalClinic.Domain/DentalClinic.Domain.abppkg",
+      "folder": "src"
+    }
+  }
+}

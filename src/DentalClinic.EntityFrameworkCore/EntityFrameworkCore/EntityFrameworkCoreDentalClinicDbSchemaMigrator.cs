@@ -1,0 +1,33 @@
+﻿using System;
+using System.Threading.Tasks;
+using Microsoft.EntityFrameworkCore;
+using Microsoft.Extensions.DependencyInjection;
+using DentalClinic.Data;
+using Volo.Abp.DependencyInjection;
+
+namespace DentalClinic.EntityFrameworkCore;
+
+public class EntityFrameworkCoreDentalClinicDbSchemaMigrator
+    : IDentalClinicDbSchemaMigrator, ITransientDependency
+{
+    private readonly IServiceProvider _serviceProvider;
+
+    public EntityFrameworkCoreDentalClinicDbSchemaMigrator(IServiceProvider serviceProvider)
+    {
+        _serviceProvider = serviceProvider;
+    }
+
+    public async Task MigrateAsync()
+    {
+        /* We intentionally resolving the DentalClinicDbContext
+         * from IServiceProvider (instead of directly injecting it)
+         * to properly get the connection string of the current tenant in the
+         * current scope.
+         */
+
+        await _serviceProvider
+            .GetRequiredService<DentalClinicDbContext>()
+            .Database
+            .MigrateAsync();
+    }
+}
