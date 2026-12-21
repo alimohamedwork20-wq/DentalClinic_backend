@@ -34,6 +34,7 @@
     "Services:Texts:Completed": "Completed",
     "Services:Texts:Cancelled": "Cancelled",
     "Services:Texts:Suspended": "Suspended",
-    "Services:Texts:AreYouSureThisActionCannotBeUndone": "Are you sure? This action cannot be undone."
+    "Services:Texts:AreYouSureThisActionCannotBeUndone": "Are you sure? This action cannot be undone.",
+    "Services:Texts:Minutes": "minutes"
   }
 }
