@@ -95,6 +95,27 @@
     "Auth:Validation:RequiredFields": "Please complete all required fields",
     "Auth:Recovery:ForgotPassword": "Forgot password?",
     "Auth:Registration:NewPatientHint": "You can create a new patient account from the registration page.",
-    "Auth:Placeholders:PinUuid": "xxxxxxxx-xxxx-xxxx-xxxx-xxxxxxxxxxxx"
+    "Auth:Placeholders:PinUuid": "xxxxxxxx-xxxx-xxxx-xxxx-xxxxxxxxxxxx",
+    "Auth:Navigation:Dashboard": "Dashboard",
+    "Auth:Navigation:Appointments": "Appointments",
+    "Auth:Navigation:Patients": "Patient Records",
+    "Auth:Navigation:Visits": "Visits",
+    "Auth:Navigation:Services": "Services & Pricing",
+    "Auth:Navigation:Doctors": "Doctors",
+    "Auth:Navigation:Specialties": "Specialties",
+    "Auth:Navigation:PatientPortal": "Patient Portal",
+    "Auth:Navigation:DoctorPortal": "Doctor Portal",
+    "Auth:Navigation:Roles": "Role Management",
+    "Auth:Navigation:Permissions": "Permission Management",
+    "Auth:Navigation:ClinicName": "Smile Clinic",
+    "Auth:Navigation:PatientAccount": "Patient Account",
+    "Auth:Navigation:ClinicManager": "Clinic Manager",
+    "Auth:Navigation:DemoMode": "Demo mode — sample data",
+    "Auth:Navigation:Logout": "Log out",
+    "Auth:Navigation:LogoutSuccess": "Logged out successfully",
+    "Auth:Navigation:LogoutFailed": "Unable to log out. Please try again.",
+    "Auth:Navigation:AccessDenied": "You do not have permission to access this page.",
+    "Auth:Navigation:Close": "Close",
+    "Auth:Navigation:OpenMenu": "Open menu"
   }
 }
