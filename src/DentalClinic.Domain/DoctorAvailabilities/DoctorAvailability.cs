@@ -12,7 +12,7 @@ namespace DentalClinic.DoctorAvailabilities
         public bool IsActive { get; set; } = true;
         public DoctorAvailability(Guid doctorId, TimeSpan fromTime, TimeSpan toTime, DayOFWeekEnum day)
         {
-            if (FromTime >= ToTime) throw new ArgumentException("FromTime must be befor ToTime.");
+            if (fromTime >= toTime) throw new ArgumentException("FromTime must be befor ToTime.");
             DoctorId = doctorId;
             FromTime = fromTime;
             ToTime = toTime;

@@ -66,7 +66,7 @@ namespace DentalClinic.DoctorAvailabilities
         {
             var query = await _repositories.GetQueryableAsync();
             var queryWithFilter = query.WhereIf(input.DoctorId != Guid.Empty, x => x.DoctorId == input.DoctorId)
-                                       .WhereIf(input.Day != null , x => x.Day == input.Day);
+                                       .WhereIf(input.Day.HasValue , x => x.Day == input.Day);
             var count = await AsyncExecuter.CountAsync(queryWithFilter);
 
             var queryWithPaged = await AsyncExecuter.ToListAsync(queryWithFilter

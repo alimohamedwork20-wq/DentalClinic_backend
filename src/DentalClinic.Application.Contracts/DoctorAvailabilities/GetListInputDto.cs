@@ -9,6 +9,6 @@ namespace DentalClinic.DoctorAvailabilities
     {
         public Guid DoctorId { get; set; }
         public DateTime Date { get; set; }
-        public DayOFWeekEnum Day { get; set; }
+        public DayOFWeekEnum? Day { get; set; }
     }
 }
