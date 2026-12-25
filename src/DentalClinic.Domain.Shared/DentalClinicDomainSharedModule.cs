@@ -124,6 +124,7 @@ public class DentalClinicDomainSharedModule : AbpModule
         Configure<AbpExceptionLocalizationOptions>(options =>
         {
             options.MapCodeNamespace("DentalClinic", typeof(DentalClinicResource));
+            options.MapCodeNamespace("DoctorPortal", typeof(DoctorPortalResource));
         });
     }
 }

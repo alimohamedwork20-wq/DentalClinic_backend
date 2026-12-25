@@ -23,13 +23,13 @@ namespace DentalClinic.DoctorAvailabilities
         {
             if (input.FromTime >= input.ToTime)
             {
-                throw new BusinessException("FromTime must be before ToTime.");
+                throw new BusinessException("DoctorPortal:InvalidTimeRange");
             }
 
             var exists = await _repositories.AnyAsync(x => x.DoctorId == input.DoctorId &&
                                                       x.Day == input.Day);
 
-            if (exists) throw new BusinessException("The doctor already has an appointment scheduled for that day.");
+            if (exists) throw new BusinessException("DoctorPortal:DuplicateAvailability");
 
             var doctorAvailability = new DoctorAvailability(input.DoctorId,input.FromTime,input.ToTime,input.Day);
 
@@ -47,7 +47,7 @@ namespace DentalClinic.DoctorAvailabilities
                                           x.ToTime > input.FromTime);
             ObjectMapper.Map(input, doctorAvailability);
 
-            if(exists) throw new BusinessException("The doctor already has an appointment scheduled for that day.");
+            if(exists) throw new BusinessException("DoctorPortal:DuplicateAvailability");
             var updated = await _repositories.UpdateAsync(doctorAvailability, autoSave: true);
             return ObjectMapper.Map<DoctorAvailability, DoctorAvailabilityDto>(updated);
         }
