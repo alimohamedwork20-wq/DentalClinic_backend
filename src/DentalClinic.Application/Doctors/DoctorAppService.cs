@@ -100,7 +100,6 @@ namespace DentalClinic.Doctors
         public async Task<DoctorDto> UpdateAsync(Guid id, CreateUpdateDoctorDto input)
         {
             var doctor = await _doctorRepository.GetAsync(id);
-            if (doctor == null) throw new EntityNotFoundException(typeof(Doctor), id);
             ObjectMapper.Map(input, doctor);
             var updated = await _doctorRepository.UpdateAsync(doctor, autoSave: true);
             return ObjectMapper.Map<Doctor, DoctorDto>(updated);

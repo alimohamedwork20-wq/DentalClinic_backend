@@ -19,6 +19,7 @@ using DentalClinic.Patients;
 using DentalClinic.Specialties;
 using DentalClinic.Pins;
 using DentalClinic.Verifications;
+using DentalClinic.DoctorAvailabilities;
 
 namespace DentalClinic.EntityFrameworkCore;
 
@@ -69,6 +70,7 @@ public class DentalClinicDbContext :
     public DbSet<Specialty> Specialties { get; set; }
     public DbSet<Pin> Pins { get; set; }
     public DbSet<Verification> Verifications { get; set; }
+    public DbSet<DoctorAvailability> DoctorAvailabilities { get; set; }
     #endregion
     public DentalClinicDbContext(DbContextOptions<DentalClinicDbContext> options)
         : base(options)
